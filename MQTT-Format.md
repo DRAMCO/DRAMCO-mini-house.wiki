@@ -59,7 +59,7 @@ The `<sensor-type>` is defined in the format below.
 	co2sensor/<own-id>/status <msg>
 
 ####  3.2.2. <a name='Messages-1'></a>Messages
-- TODO
+- `uint_16` formatted as string
 
 ###  3.3. <a name='Color'></a>Color 
 
@@ -74,7 +74,7 @@ The `<sensor-type>` is defined in the format below.
 ####  3.4.1. <a name='Publishesto-1'></a>Publishes to
 	luxsensor/<own-id>/status <msg>
 ####  3.4.2. <a name='Messages-1'></a>Messages
-- TODO
+- `float` formatted as string
 
 ###  3.5. <a name='Fireplace'></a>Fire place
 
