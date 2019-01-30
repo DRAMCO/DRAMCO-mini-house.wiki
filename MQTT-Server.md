@@ -1,0 +1,2 @@
+- On the LAN: `dramco-mqtt-server.local`
+- Internal: `dramco-mqtt-server.duckdns.org`
