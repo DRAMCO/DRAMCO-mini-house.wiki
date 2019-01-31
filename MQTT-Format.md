@@ -99,6 +99,8 @@ The `<sensor-type>` is defined in the format below.
 ####  3.6.3. <a name='Messages-1'></a>Messages
 - "up"
 - "down"
+- "going up" (status only)
+- "going down" (status only)
 
 ###  3.7. <a name='Button'></a>Button
 
