@@ -29,13 +29,15 @@ The `<own-id>` is formatted as `<sensor-type>-<unique-id>` where the `<unique-id
 The `<sensor-type>` is defined in the format below.
 
 ##  2. <a name='Supportedsensortypes'></a>Supported sensor types
-- doorlock 
-- co2sensor
-- colorsensor
-- luxsensor  
-- fireplace sensor  
-- curtain   
-- button
+| Sensor Type      	| Update Frequency 	|
+|------------------	|------------------	|
+| doorlock         	| onChange         	|
+| co2sensor        	| every second     	|
+| colorsensor      	| every second     	|
+| luxsensor        	| every second     	|
+| fireplace sensor 	| onChange         	|
+| curtain          	| onChange         	|
+| button           	| onChange         	|
 
 ##  3. <a name='MQTTmessageformatpersensortype'></a>MQTT message format per sensor type
 
