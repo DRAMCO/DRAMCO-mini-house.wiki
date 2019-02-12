@@ -107,8 +107,11 @@ The `<sensor-type>` is defined in the format below.
 ###  3.7. <a name='Button'></a>Button
 
 ####  3.7.1. <a name='Publishesto-1'></a>Publishes to
-	button/<own-id>/status 	"toggled"
+	button/<own-id>/status 	<msg>
 
+#### 3.7.2. <a name='Messages-1'></a>Messages
+- "pressed"
+- "released"
 
 ##  4. <a name='Exampleusageoftopics'></a>Example usage of topics
 
