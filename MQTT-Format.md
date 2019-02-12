@@ -116,7 +116,7 @@ The `<sensor-type>` is defined in the format below.
 ##  4. <a name='Exampleusageoftopics'></a>Example usage of topics
 
 - Pull up the `curtain-93a3` curtain: ´curtain/curtain-93a3/set "up"´
-- Listen to the status of **a** button: ´button/+/status "up"´
+- Listen to the status of **a** button: ´button/+/status´
 
 ###  4.1. <a name='Accessablesensors'></a>Accessable sensors
 - co2sensor-0c02
